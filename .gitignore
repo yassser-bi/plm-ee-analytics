@@ -1,0 +1,9 @@
+data/
+lakehouse/
+exports/
+mlruns/
+mlartifacts/
+__pycache__/
+.pytest_cache/
+.databricks/
+*.pbix.bak
